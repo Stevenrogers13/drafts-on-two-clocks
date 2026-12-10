@@ -1,0 +1,2 @@
+# torch (CUDA build) is preinstalled on the Colab T4; the kit's setup script handles it
+transformers==5.15.1
